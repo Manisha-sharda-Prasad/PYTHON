@@ -1,4 +1,4 @@
-## Side notes
+## Side note
 ### Databricks
 - https://dbc-b6e371d3-8419.cloud.databricks.com/?autoLogin=true&o=4490743212289665&dbx_source=direct
 - prasad4manisha
